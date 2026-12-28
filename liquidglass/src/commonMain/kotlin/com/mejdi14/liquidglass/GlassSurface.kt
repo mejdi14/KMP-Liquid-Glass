@@ -164,7 +164,7 @@ internal fun Modifier.actionLens(
     val source = if (policy.forceFallback || policy.reducedTransparency) null else LocalBackdrop.current
     return then(SurfaceElement(
         material.copy(cornerRadius = 24.dp), policy.reducedTransparency, source,
-        press, onBackendChanged, merge = progress,
+        if (policy.reducedMotion) null else press, onBackendChanged, merge = progress,
     ))
 }
 

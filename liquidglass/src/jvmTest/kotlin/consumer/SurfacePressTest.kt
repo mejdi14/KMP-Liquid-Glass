@@ -19,10 +19,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.use
 import com.mejdi14.liquidglass.GlassBackdrop
 import com.mejdi14.liquidglass.GlassBackend
+import com.mejdi14.liquidglass.GlassHost
 import com.mejdi14.liquidglass.GlassMaterial
 import com.mejdi14.liquidglass.GlassPreferences
 import com.mejdi14.liquidglass.GlassPress
 import com.mejdi14.liquidglass.GlassSurface
+import com.mejdi14.liquidglass.actionLens
 import org.jetbrains.skia.Bitmap
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -30,6 +32,47 @@ import kotlin.test.assertFalse
 import kotlin.test.assertNotEquals
 
 class SurfacePressTest {
+    @Test
+    fun actionLensStopsReadingPressureAcrossLiveAndFallbackPolicyChanges() {
+        var policy by mutableStateOf(GlassPreferences())
+        var reads = 0
+        val backends = mutableListOf<GlassBackend>()
+        ImageComposeScene(160, 48) {
+            GlassHost(preferences = policy, source = {
+                Box(Modifier.fillMaxSize().background(Color.Blue))
+            }) {
+                Box(
+                    Modifier.fillMaxSize().actionLens(
+                        material = GlassMaterial.Clear,
+                        progress = { 0f },
+                        press = {
+                            check(!policy.reducedMotion)
+                            reads++
+                            GlassPress()
+                        },
+                        onBackendChanged = { backends.add(it) },
+                    ),
+                )
+            }
+        }.use { scene ->
+            fun frame(ms: Int, backend: GlassBackend) {
+                reads = 0
+                scene.render(ms * 1_000_000L).close()
+                assertEquals(!policy.reducedMotion, reads > 0)
+                assertEquals(backend, backends.last())
+            }
+            frame(0, GlassBackend.SkSL)
+            policy = GlassPreferences(reducedMotion = true)
+            frame(16, GlassBackend.SkSL)
+            policy = GlassPreferences(reducedMotion = true, forceFallback = true)
+            frame(32, GlassBackend.Compose)
+            policy = GlassPreferences(reducedTransparency = true)
+            frame(48, GlassBackend.Compose)
+            policy = GlassPreferences()
+            frame(64, GlassBackend.SkSL)
+        }
+    }
+
     @Test
     fun nestedLensesNeverRecordTheirForegroundAndOnlyReadPressureAtDraw() {
         var pressure by mutableStateOf<GlassPress?>(null)

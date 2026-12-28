@@ -53,17 +53,18 @@ internal fun PositionalLens(
             label = "Lens bounds",
         )
     } else null
-    val artwork = rememberGraphicsLayer()
+    // Drop the recorded strip as well as the lens input when replay is disabled.
+    val artwork = if (preferences.reducedTransparency || preferences.forceFallback) null
+        else rememberGraphicsLayer()
     val backend = remember(onBackendChanged) { LensBackend(onBackendChanged) }
     fun position() = if (dragging) target else animated?.value ?: destination()
     fun travelling() = animated != null && (held || animated.value != target)
-    fun refracting() = target != null && !preferences.reducedTransparency &&
-        !preferences.forceFallback && (hosted || travelling())
+    fun refracting() = target != null && artwork != null && !artwork.isReleased && (hosted || travelling())
 
     Box(modifier) {
         Box(
             Modifier.drawWithContent {
-                if (refracting() && !artwork.isReleased) {
+                if (artwork != null && refracting()) {
                     artwork.record { this@drawWithContent.drawContent() }
                     drawLayer(artwork)
                 } else {
@@ -96,7 +97,7 @@ internal fun PositionalLens(
                 drawRect(fill, alpha = if (hasScene) 0.67f else 1f)
                 val bounds = position() ?: return@glassUnderlay
                 // Center relative to the padded input. Only pixels inside the lens are replaced.
-                if (!artwork.isReleased) scale(if (travelling()) 1.09f else 1f) {
+                if (artwork != null && !artwork.isReleased) scale(if (travelling()) 1.09f else 1f) {
                     translate(center.x - bounds.center.x, center.y - bounds.center.y) { drawLayer(artwork) }
                 }
             },
