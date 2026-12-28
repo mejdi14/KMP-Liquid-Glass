@@ -1,6 +1,7 @@
 package com.mejdi14.liquidglass
 
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
@@ -19,12 +20,51 @@ import androidx.compose.ui.layout.findRootCoordinates
 import androidx.compose.ui.layout.onPlaced
 
 /**
+ * Installs a [GlassOverlayHost] and a [GlassBackdrop] for one Compose window. Place it outside
+ * scrolling containers. It fills the available space within [modifier]. The [source] matches
+ * those bounds and draws behind [content]. Keep controls and labels in [content] so they stay
+ * sharp. Overlays draw above both slots in registration order.
+ *
+ * Both slots inherit [material] and [preferences] as their local defaults. Nested hosts have
+ * their own source and overlay stack. The source itself never samples an enclosing backdrop.
+ *
+ * With [GlassPreferences.reducedTransparency] or [GlassPreferences.forceFallback], the host draws
+ * [source] directly and exposes no recorded pixels, even to a lens overriding its preferences.
+ * Changing policy preserves both slots' remembered state. Use [GlassOverlayHost] around a plain
+ * [GlassBackdrop] if individual lenses must opt back into sampling while their parent opts out.
+ */
+@Composable
+public fun GlassHost(
+    modifier: Modifier = Modifier,
+    material: GlassMaterial = LocalGlassMaterial.current,
+    preferences: GlassPreferences = LocalGlassPreferences.current,
+    source: @Composable () -> Unit,
+    content: @Composable () -> Unit,
+) {
+    CompositionLocalProvider(
+        LocalGlassMaterial provides material,
+        LocalGlassPreferences provides preferences,
+    ) {
+        GlassOverlayHost(modifier) {
+            GlassBackdrop(
+                modifier = Modifier.fillMaxSize(),
+                recordSource = !preferences.reducedTransparency && !preferences.forceFallback,
+                source = source,
+                content = content,
+            )
+        }
+    }
+}
+
+/**
  * Draws [source] once behind [content] and scopes its pixels to [GlassSurface]s in that overlay.
  * Size the host with [modifier] or the overlay. The source matches the resulting bounds and
  * never consumes an enclosing backdrop. Nested hosts supply independent sources.
  *
  * Put overlays in the same Compose root. A separate window needs its own host and source.
  * Keep controls, labels and focus indicators in [content] to exclude them from sampling.
+ * This host always records so individual lenses can override the inherited preferences.
+ * Use [GlassHost] to skip recording for the entire scene when sampling is disabled.
  */
 @Composable
 public fun GlassBackdrop(
@@ -32,21 +72,38 @@ public fun GlassBackdrop(
     source: @Composable () -> Unit,
     content: @Composable () -> Unit,
 ) {
-    val layer = rememberGraphicsLayer()
-    val backdrop = remember(layer) { BackdropSource(layer) }
+    GlassBackdrop(modifier, recordSource = true, source = source, content = content)
+}
+
+@Composable
+private fun GlassBackdrop(
+    modifier: Modifier,
+    recordSource: Boolean,
+    source: @Composable () -> Unit,
+    content: @Composable () -> Unit,
+) {
+    // Only the recording resources leave composition when policy changes.
+    val backdrop = if (recordSource) {
+        val layer = rememberGraphicsLayer()
+        remember(layer) { BackdropSource(layer) }
+    } else null
     Box(modifier) {
         CompositionLocalProvider(LocalBackdrop provides null) {
-            Box(
+            val drawing = if (backdrop == null) {
+                Modifier.drawWithContent { clipRect { this@drawWithContent.drawContent() } }
+            } else {
                 // Keep invalidations from the overlay out of the source recording pass.
-                Modifier.matchParentSize().onPlaced { backdrop.coordinates = it }.graphicsLayer().drawWithContent {
+                Modifier.onPlaced { backdrop.coordinates = it }.graphicsLayer().drawWithContent {
+                    val layer = backdrop.layer
                     if (size.isEmpty() || layer.isReleased) {
                         drawContent()
                     } else {
                         layer.record { clipRect { this@drawWithContent.drawContent() } }
                         drawLayer(layer)
                     }
-                },
-            ) { source() }
+                }
+            }
+            Box(Modifier.matchParentSize().then(drawing)) { source() }
         }
         // Keep even negative-z overlay children after the source.
         CompositionLocalProvider(LocalBackdrop provides backdrop) {

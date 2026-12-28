@@ -75,6 +75,7 @@ public final class com/mejdi14/liquidglass/GlassActionStatus : java/lang/Enum {
 
 public final class com/mejdi14/liquidglass/GlassBackdropKt {
 	public static final fun GlassBackdrop (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun GlassHost (Landroidx/compose/ui/Modifier;Lcom/mejdi14/liquidglass/GlassMaterial;Lcom/mejdi14/liquidglass/GlassPreferences;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
 
 public final class com/mejdi14/liquidglass/GlassBackend : java/lang/Enum {
