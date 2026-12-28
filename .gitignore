@@ -1,0 +1,30 @@
+# Gradle, Kotlin and generated outputs
+.gradle/
+.kotlin/
+build/
+node_modules/
+
+# Local SDK, signing and secrets
+local.properties
+key.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+.env
+.env.*
+
+# IDE and Xcode user state
+.idea/
+*.iml
+.vscode/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcarchive
+
+# Finder and Explorer
+.DS_Store
+._*
+Thumbs.db

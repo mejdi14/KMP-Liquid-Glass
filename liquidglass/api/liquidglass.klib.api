@@ -1,0 +1,784 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.mejdi14:liquidglass>
+final enum class com.mejdi14.liquidglass/GlassAccordionStyle : kotlin/Enum<com.mejdi14.liquidglass/GlassAccordionStyle> { // com.mejdi14.liquidglass/GlassAccordionStyle|null[0]
+    enum entry Pills // com.mejdi14.liquidglass/GlassAccordionStyle.Pills|null[0]
+    enum entry Tiles // com.mejdi14.liquidglass/GlassAccordionStyle.Tiles|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassAccordionStyle.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassAccordionStyle> // com.mejdi14.liquidglass/GlassAccordionStyle.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassAccordionStyle // com.mejdi14.liquidglass/GlassAccordionStyle.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassAccordionStyle> // com.mejdi14.liquidglass/GlassAccordionStyle.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassActionStatus : kotlin/Enum<com.mejdi14.liquidglass/GlassActionStatus> { // com.mejdi14.liquidglass/GlassActionStatus|null[0]
+    enum entry Failed // com.mejdi14.liquidglass/GlassActionStatus.Failed|null[0]
+    enum entry Idle // com.mejdi14.liquidglass/GlassActionStatus.Idle|null[0]
+    enum entry Pending // com.mejdi14.liquidglass/GlassActionStatus.Pending|null[0]
+    enum entry Succeeded // com.mejdi14.liquidglass/GlassActionStatus.Succeeded|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassActionStatus.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassActionStatus> // com.mejdi14.liquidglass/GlassActionStatus.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassActionStatus // com.mejdi14.liquidglass/GlassActionStatus.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassActionStatus> // com.mejdi14.liquidglass/GlassActionStatus.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassBackend : kotlin/Enum<com.mejdi14.liquidglass/GlassBackend> { // com.mejdi14.liquidglass/GlassBackend|null[0]
+    enum entry Agsl // com.mejdi14.liquidglass/GlassBackend.Agsl|null[0]
+    enum entry Compose // com.mejdi14.liquidglass/GlassBackend.Compose|null[0]
+    enum entry SkSL // com.mejdi14.liquidglass/GlassBackend.SkSL|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassBackend.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassBackend> // com.mejdi14.liquidglass/GlassBackend.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassBackend // com.mejdi14.liquidglass/GlassBackend.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassBackend> // com.mejdi14.liquidglass/GlassBackend.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassBadgeSeparator : kotlin/Enum<com.mejdi14.liquidglass/GlassBadgeSeparator> { // com.mejdi14.liquidglass/GlassBadgeSeparator|null[0]
+    enum entry Diamond // com.mejdi14.liquidglass/GlassBadgeSeparator.Diamond|null[0]
+    enum entry Dot // com.mejdi14.liquidglass/GlassBadgeSeparator.Dot|null[0]
+    enum entry Space // com.mejdi14.liquidglass/GlassBadgeSeparator.Space|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassBadgeSeparator.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassBadgeSeparator> // com.mejdi14.liquidglass/GlassBadgeSeparator.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassBadgeSeparator // com.mejdi14.liquidglass/GlassBadgeSeparator.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassBadgeSeparator> // com.mejdi14.liquidglass/GlassBadgeSeparator.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassCheckboxShape : kotlin/Enum<com.mejdi14.liquidglass/GlassCheckboxShape> { // com.mejdi14.liquidglass/GlassCheckboxShape|null[0]
+    enum entry Circle // com.mejdi14.liquidglass/GlassCheckboxShape.Circle|null[0]
+    enum entry RoundedSquare // com.mejdi14.liquidglass/GlassCheckboxShape.RoundedSquare|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassCheckboxShape.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassCheckboxShape> // com.mejdi14.liquidglass/GlassCheckboxShape.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassCheckboxShape // com.mejdi14.liquidglass/GlassCheckboxShape.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassCheckboxShape> // com.mejdi14.liquidglass/GlassCheckboxShape.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassDateOrder : kotlin/Enum<com.mejdi14.liquidglass/GlassDateOrder> { // com.mejdi14.liquidglass/GlassDateOrder|null[0]
+    enum entry DayMonthYear // com.mejdi14.liquidglass/GlassDateOrder.DayMonthYear|null[0]
+    enum entry MonthDayYear // com.mejdi14.liquidglass/GlassDateOrder.MonthDayYear|null[0]
+    enum entry YearMonthDay // com.mejdi14.liquidglass/GlassDateOrder.YearMonthDay|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassDateOrder.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassDateOrder> // com.mejdi14.liquidglass/GlassDateOrder.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassDateOrder // com.mejdi14.liquidglass/GlassDateOrder.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassDateOrder> // com.mejdi14.liquidglass/GlassDateOrder.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassDialogDismissReason : kotlin/Enum<com.mejdi14.liquidglass/GlassDialogDismissReason> { // com.mejdi14.liquidglass/GlassDialogDismissReason|null[0]
+    enum entry Accessibility // com.mejdi14.liquidglass/GlassDialogDismissReason.Accessibility|null[0]
+    enum entry Back // com.mejdi14.liquidglass/GlassDialogDismissReason.Back|null[0]
+    enum entry Cancel // com.mejdi14.liquidglass/GlassDialogDismissReason.Cancel|null[0]
+    enum entry Escape // com.mejdi14.liquidglass/GlassDialogDismissReason.Escape|null[0]
+    enum entry Outside // com.mejdi14.liquidglass/GlassDialogDismissReason.Outside|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassDialogDismissReason.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassDialogDismissReason> // com.mejdi14.liquidglass/GlassDialogDismissReason.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassDialogDismissReason // com.mejdi14.liquidglass/GlassDialogDismissReason.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassDialogDismissReason> // com.mejdi14.liquidglass/GlassDialogDismissReason.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassHourCycle : kotlin/Enum<com.mejdi14.liquidglass/GlassHourCycle> { // com.mejdi14.liquidglass/GlassHourCycle|null[0]
+    enum entry H12 // com.mejdi14.liquidglass/GlassHourCycle.H12|null[0]
+    enum entry H24 // com.mejdi14.liquidglass/GlassHourCycle.H24|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassHourCycle.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassHourCycle> // com.mejdi14.liquidglass/GlassHourCycle.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassHourCycle // com.mejdi14.liquidglass/GlassHourCycle.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassHourCycle> // com.mejdi14.liquidglass/GlassHourCycle.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassMenuDismissReason : kotlin/Enum<com.mejdi14.liquidglass/GlassMenuDismissReason> { // com.mejdi14.liquidglass/GlassMenuDismissReason|null[0]
+    enum entry Accessibility // com.mejdi14.liquidglass/GlassMenuDismissReason.Accessibility|null[0]
+    enum entry AnchorRemoved // com.mejdi14.liquidglass/GlassMenuDismissReason.AnchorRemoved|null[0]
+    enum entry Back // com.mejdi14.liquidglass/GlassMenuDismissReason.Back|null[0]
+    enum entry Command // com.mejdi14.liquidglass/GlassMenuDismissReason.Command|null[0]
+    enum entry Escape // com.mejdi14.liquidglass/GlassMenuDismissReason.Escape|null[0]
+    enum entry Outside // com.mejdi14.liquidglass/GlassMenuDismissReason.Outside|null[0]
+    enum entry Tab // com.mejdi14.liquidglass/GlassMenuDismissReason.Tab|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassMenuDismissReason.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassMenuDismissReason> // com.mejdi14.liquidglass/GlassMenuDismissReason.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassMenuDismissReason // com.mejdi14.liquidglass/GlassMenuDismissReason.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassMenuDismissReason> // com.mejdi14.liquidglass/GlassMenuDismissReason.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassReelField : kotlin/Enum<com.mejdi14.liquidglass/GlassReelField> { // com.mejdi14.liquidglass/GlassReelField|null[0]
+    enum entry Day // com.mejdi14.liquidglass/GlassReelField.Day|null[0]
+    enum entry Hour // com.mejdi14.liquidglass/GlassReelField.Hour|null[0]
+    enum entry Minute // com.mejdi14.liquidglass/GlassReelField.Minute|null[0]
+    enum entry Month // com.mejdi14.liquidglass/GlassReelField.Month|null[0]
+    enum entry Period // com.mejdi14.liquidglass/GlassReelField.Period|null[0]
+    enum entry Year // com.mejdi14.liquidglass/GlassReelField.Year|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassReelField.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassReelField> // com.mejdi14.liquidglass/GlassReelField.entries.<get-entries>|<get-entries>#static(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassReelField.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassReelField.label.<get-label>|<get-label>(){}[0]
+
+    final fun format(kotlin/Int): kotlin/String // com.mejdi14.liquidglass/GlassReelField.format|format(kotlin.Int){}[0]
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassReelField // com.mejdi14.liquidglass/GlassReelField.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassReelField> // com.mejdi14.liquidglass/GlassReelField.values|values#static(){}[0]
+}
+
+final enum class com.mejdi14.liquidglass/GlassSweepOrigin : kotlin/Enum<com.mejdi14.liquidglass/GlassSweepOrigin> { // com.mejdi14.liquidglass/GlassSweepOrigin|null[0]
+    enum entry Bottom // com.mejdi14.liquidglass/GlassSweepOrigin.Bottom|null[0]
+    enum entry Center // com.mejdi14.liquidglass/GlassSweepOrigin.Center|null[0]
+    enum entry Left // com.mejdi14.liquidglass/GlassSweepOrigin.Left|null[0]
+    enum entry Right // com.mejdi14.liquidglass/GlassSweepOrigin.Right|null[0]
+    enum entry Top // com.mejdi14.liquidglass/GlassSweepOrigin.Top|null[0]
+
+    final val entries // com.mejdi14.liquidglass/GlassSweepOrigin.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.mejdi14.liquidglass/GlassSweepOrigin> // com.mejdi14.liquidglass/GlassSweepOrigin.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.mejdi14.liquidglass/GlassSweepOrigin // com.mejdi14.liquidglass/GlassSweepOrigin.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.mejdi14.liquidglass/GlassSweepOrigin> // com.mejdi14.liquidglass/GlassSweepOrigin.values|values#static(){}[0]
+}
+
+sealed interface <#A: kotlin/Any> com.mejdi14.liquidglass/GlassMenuEntry { // com.mejdi14.liquidglass/GlassMenuEntry|null[0]
+    abstract val enabled // com.mejdi14.liquidglass/GlassMenuEntry.enabled|{}enabled[0]
+        abstract fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuEntry.enabled.<get-enabled>|<get-enabled>(){}[0]
+    abstract val key // com.mejdi14.liquidglass/GlassMenuEntry.key|{}key[0]
+        abstract fun <get-key>(): #A // com.mejdi14.liquidglass/GlassMenuEntry.key.<get-key>|<get-key>(){}[0]
+    abstract val label // com.mejdi14.liquidglass/GlassMenuEntry.label|{}label[0]
+        abstract fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassMenuEntry.label.<get-label>|<get-label>(){}[0]
+}
+
+sealed interface com.mejdi14.liquidglass/GlassSearchResults { // com.mejdi14.liquidglass/GlassSearchResults|null[0]
+    final class Ready : com.mejdi14.liquidglass/GlassSearchResults { // com.mejdi14.liquidglass/GlassSearchResults.Ready|null[0]
+        constructor <init>(kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem>) // com.mejdi14.liquidglass/GlassSearchResults.Ready.<init>|<init>(kotlin.collections.List<com.mejdi14.liquidglass.GlassSearchItem>){}[0]
+
+        final val items // com.mejdi14.liquidglass/GlassSearchResults.Ready.items|{}items[0]
+            final fun <get-items>(): kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem> // com.mejdi14.liquidglass/GlassSearchResults.Ready.items.<get-items>|<get-items>(){}[0]
+
+        final fun component1(): kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem> // com.mejdi14.liquidglass/GlassSearchResults.Ready.component1|component1(){}[0]
+        final fun copy(kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem> = ...): com.mejdi14.liquidglass/GlassSearchResults.Ready // com.mejdi14.liquidglass/GlassSearchResults.Ready.copy|copy(kotlin.collections.List<com.mejdi14.liquidglass.GlassSearchItem>){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchResults.Ready.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchResults.Ready.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchResults.Ready.toString|toString(){}[0]
+    }
+
+    final object Error : com.mejdi14.liquidglass/GlassSearchResults { // com.mejdi14.liquidglass/GlassSearchResults.Error|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchResults.Error.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchResults.Error.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchResults.Error.toString|toString(){}[0]
+    }
+
+    final object Loading : com.mejdi14.liquidglass/GlassSearchResults { // com.mejdi14.liquidglass/GlassSearchResults.Loading|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchResults.Loading.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchResults.Loading.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchResults.Loading.toString|toString(){}[0]
+    }
+}
+
+sealed interface com.mejdi14.liquidglass/GlassSearchSource { // com.mejdi14.liquidglass/GlassSearchSource|null[0]
+    abstract val key // com.mejdi14.liquidglass/GlassSearchSource.key|{}key[0]
+        abstract fun <get-key>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.key.<get-key>|<get-key>(){}[0]
+    abstract val label // com.mejdi14.liquidglass/GlassSearchSource.label|{}label[0]
+        abstract fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.label.<get-label>|<get-label>(){}[0]
+
+    final class Provider : com.mejdi14.liquidglass/GlassSearchSource { // com.mejdi14.liquidglass/GlassSearchSource.Provider|null[0]
+        constructor <init>(kotlin/String, kotlin/String, kotlin/Long = ..., kotlin.coroutines/SuspendFunction1<kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem>>) // com.mejdi14.liquidglass/GlassSearchSource.Provider.<init>|<init>(kotlin.String;kotlin.String;kotlin.Long;kotlin.coroutines.SuspendFunction1<kotlin.String,kotlin.collections.List<com.mejdi14.liquidglass.GlassSearchItem>>){}[0]
+
+        final val debounceMillis // com.mejdi14.liquidglass/GlassSearchSource.Provider.debounceMillis|{}debounceMillis[0]
+            final fun <get-debounceMillis>(): kotlin/Long // com.mejdi14.liquidglass/GlassSearchSource.Provider.debounceMillis.<get-debounceMillis>|<get-debounceMillis>(){}[0]
+        final val key // com.mejdi14.liquidglass/GlassSearchSource.Provider.key|{}key[0]
+            final fun <get-key>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Provider.key.<get-key>|<get-key>(){}[0]
+        final val label // com.mejdi14.liquidglass/GlassSearchSource.Provider.label|{}label[0]
+            final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Provider.label.<get-label>|<get-label>(){}[0]
+        final val search // com.mejdi14.liquidglass/GlassSearchSource.Provider.search|{}search[0]
+            final fun <get-search>(): kotlin.coroutines/SuspendFunction1<kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem>> // com.mejdi14.liquidglass/GlassSearchSource.Provider.search.<get-search>|<get-search>(){}[0]
+
+        final fun component1(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Provider.component1|component1(){}[0]
+        final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Provider.component2|component2(){}[0]
+        final fun component3(): kotlin/Long // com.mejdi14.liquidglass/GlassSearchSource.Provider.component3|component3(){}[0]
+        final fun component4(): kotlin.coroutines/SuspendFunction1<kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem>> // com.mejdi14.liquidglass/GlassSearchSource.Provider.component4|component4(){}[0]
+        final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/Long = ..., kotlin.coroutines/SuspendFunction1<kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchItem>> = ...): com.mejdi14.liquidglass/GlassSearchSource.Provider // com.mejdi14.liquidglass/GlassSearchSource.Provider.copy|copy(kotlin.String;kotlin.String;kotlin.Long;kotlin.coroutines.SuspendFunction1<kotlin.String,kotlin.collections.List<com.mejdi14.liquidglass.GlassSearchItem>>){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchSource.Provider.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchSource.Provider.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Provider.toString|toString(){}[0]
+    }
+
+    final class Supplied : com.mejdi14.liquidglass/GlassSearchSource { // com.mejdi14.liquidglass/GlassSearchSource.Supplied|null[0]
+        constructor <init>(kotlin/String, kotlin/String, kotlin/String, com.mejdi14.liquidglass/GlassSearchResults) // com.mejdi14.liquidglass/GlassSearchSource.Supplied.<init>|<init>(kotlin.String;kotlin.String;kotlin.String;com.mejdi14.liquidglass.GlassSearchResults){}[0]
+
+        final val key // com.mejdi14.liquidglass/GlassSearchSource.Supplied.key|{}key[0]
+            final fun <get-key>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.key.<get-key>|<get-key>(){}[0]
+        final val label // com.mejdi14.liquidglass/GlassSearchSource.Supplied.label|{}label[0]
+            final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.label.<get-label>|<get-label>(){}[0]
+        final val query // com.mejdi14.liquidglass/GlassSearchSource.Supplied.query|{}query[0]
+            final fun <get-query>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.query.<get-query>|<get-query>(){}[0]
+        final val results // com.mejdi14.liquidglass/GlassSearchSource.Supplied.results|{}results[0]
+            final fun <get-results>(): com.mejdi14.liquidglass/GlassSearchResults // com.mejdi14.liquidglass/GlassSearchSource.Supplied.results.<get-results>|<get-results>(){}[0]
+
+        final fun component1(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.component1|component1(){}[0]
+        final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.component2|component2(){}[0]
+        final fun component3(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.component3|component3(){}[0]
+        final fun component4(): com.mejdi14.liquidglass/GlassSearchResults // com.mejdi14.liquidglass/GlassSearchSource.Supplied.component4|component4(){}[0]
+        final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., com.mejdi14.liquidglass/GlassSearchResults = ...): com.mejdi14.liquidglass/GlassSearchSource.Supplied // com.mejdi14.liquidglass/GlassSearchSource.Supplied.copy|copy(kotlin.String;kotlin.String;kotlin.String;com.mejdi14.liquidglass.GlassSearchResults){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchSource.Supplied.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchSource.Supplied.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchSource.Supplied.toString|toString(){}[0]
+    }
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassAccordionItem { // com.mejdi14.liquidglass/GlassAccordionItem|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean = ...) // com.mejdi14.liquidglass/GlassAccordionItem.<init>|<init>(1:0;kotlin.String;kotlin.Boolean){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassAccordionItem.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassAccordionItem.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassAccordionItem.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassAccordionItem.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassAccordionItem.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassAccordionItem.label.<get-label>|<get-label>(){}[0]
+
+    final fun component1(): #A // com.mejdi14.liquidglass/GlassAccordionItem.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassAccordionItem.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean // com.mejdi14.liquidglass/GlassAccordionItem.component3|component3(){}[0]
+    final fun copy(#A = ..., kotlin/String = ..., kotlin/Boolean = ...): com.mejdi14.liquidglass/GlassAccordionItem<#A> // com.mejdi14.liquidglass/GlassAccordionItem.copy|copy(1:0;kotlin.String;kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassAccordionItem.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassAccordionItem.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassAccordionItem.toString|toString(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassButtonAction { // com.mejdi14.liquidglass/GlassButtonAction|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? = ..., kotlin/Boolean = ..., kotlin/Function1<androidx.compose.ui.geometry/Rect?, kotlin/Unit>? = ..., kotlin/Function0<kotlin/Unit>) // com.mejdi14.liquidglass/GlassButtonAction.<init>|<init>(1:0;kotlin.String;kotlin.Boolean;kotlin.Boolean;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Boolean;kotlin.Function1<androidx.compose.ui.geometry.Rect?,kotlin.Unit>?;kotlin.Function0<kotlin.Unit>){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassButtonAction.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val icon // com.mejdi14.liquidglass/GlassButtonAction.icon|{}icon[0]
+        final fun <get-icon>(): kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? // com.mejdi14.liquidglass/GlassButtonAction.icon.<get-icon>|<get-icon>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassButtonAction.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassButtonAction.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassButtonAction.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassButtonAction.label.<get-label>|<get-label>(){}[0]
+    final val onAnchorChanged // com.mejdi14.liquidglass/GlassButtonAction.onAnchorChanged|{}onAnchorChanged[0]
+        final fun <get-onAnchorChanged>(): kotlin/Function1<androidx.compose.ui.geometry/Rect?, kotlin/Unit>? // com.mejdi14.liquidglass/GlassButtonAction.onAnchorChanged.<get-onAnchorChanged>|<get-onAnchorChanged>(){}[0]
+    final val onClick // com.mejdi14.liquidglass/GlassButtonAction.onClick|{}onClick[0]
+        final fun <get-onClick>(): kotlin/Function0<kotlin/Unit> // com.mejdi14.liquidglass/GlassButtonAction.onClick.<get-onClick>|<get-onClick>(){}[0]
+    final val revealLabel // com.mejdi14.liquidglass/GlassButtonAction.revealLabel|{}revealLabel[0]
+        final fun <get-revealLabel>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.revealLabel.<get-revealLabel>|<get-revealLabel>(){}[0]
+    final val separatorBefore // com.mejdi14.liquidglass/GlassButtonAction.separatorBefore|{}separatorBefore[0]
+        final fun <get-separatorBefore>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.separatorBefore.<get-separatorBefore>|<get-separatorBefore>(){}[0]
+
+    final fun component1(): #A // com.mejdi14.liquidglass/GlassButtonAction.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassButtonAction.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.component3|component3(){}[0]
+    final fun component4(): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.component4|component4(){}[0]
+    final fun component5(): kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? // com.mejdi14.liquidglass/GlassButtonAction.component5|component5(){}[0]
+    final fun component6(): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.component6|component6(){}[0]
+    final fun component7(): kotlin/Function1<androidx.compose.ui.geometry/Rect?, kotlin/Unit>? // com.mejdi14.liquidglass/GlassButtonAction.component7|component7(){}[0]
+    final fun component8(): kotlin/Function0<kotlin/Unit> // com.mejdi14.liquidglass/GlassButtonAction.component8|component8(){}[0]
+    final fun copy(#A = ..., kotlin/String = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? = ..., kotlin/Boolean = ..., kotlin/Function1<androidx.compose.ui.geometry/Rect?, kotlin/Unit>? = ..., kotlin/Function0<kotlin/Unit> = ...): com.mejdi14.liquidglass/GlassButtonAction<#A> // com.mejdi14.liquidglass/GlassButtonAction.copy|copy(1:0;kotlin.String;kotlin.Boolean;kotlin.Boolean;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Boolean;kotlin.Function1<androidx.compose.ui.geometry.Rect?,kotlin.Unit>?;kotlin.Function0<kotlin.Unit>){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassButtonAction.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassButtonAction.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassButtonAction.toString|toString(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassMenuCheck : com.mejdi14.liquidglass/GlassMenuEntry<#A> { // com.mejdi14.liquidglass/GlassMenuCheck|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean, kotlin/Boolean = ..., kotlin/Function1<kotlin/Boolean, kotlin/Unit>) // com.mejdi14.liquidglass/GlassMenuCheck.<init>|<init>(1:0;kotlin.String;kotlin.Boolean;kotlin.Boolean;kotlin.Function1<kotlin.Boolean,kotlin.Unit>){}[0]
+
+    final val checked // com.mejdi14.liquidglass/GlassMenuCheck.checked|{}checked[0]
+        final fun <get-checked>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuCheck.checked.<get-checked>|<get-checked>(){}[0]
+    final val enabled // com.mejdi14.liquidglass/GlassMenuCheck.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuCheck.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassMenuCheck.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassMenuCheck.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassMenuCheck.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassMenuCheck.label.<get-label>|<get-label>(){}[0]
+    final val onCheckedChange // com.mejdi14.liquidglass/GlassMenuCheck.onCheckedChange|{}onCheckedChange[0]
+        final fun <get-onCheckedChange>(): kotlin/Function1<kotlin/Boolean, kotlin/Unit> // com.mejdi14.liquidglass/GlassMenuCheck.onCheckedChange.<get-onCheckedChange>|<get-onCheckedChange>(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassMenuGroup : com.mejdi14.liquidglass/GlassMenuEntry<#A> { // com.mejdi14.liquidglass/GlassMenuGroup|null[0]
+    constructor <init>(#A, kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassMenuEntry<#A>>) // com.mejdi14.liquidglass/GlassMenuGroup.<init>|<init>(1:0;kotlin.String;kotlin.collections.List<com.mejdi14.liquidglass.GlassMenuEntry<1:0>>){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassMenuGroup.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuGroup.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val items // com.mejdi14.liquidglass/GlassMenuGroup.items|{}items[0]
+        final fun <get-items>(): kotlin.collections/List<com.mejdi14.liquidglass/GlassMenuEntry<#A>> // com.mejdi14.liquidglass/GlassMenuGroup.items.<get-items>|<get-items>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassMenuGroup.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassMenuGroup.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassMenuGroup.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassMenuGroup.label.<get-label>|<get-label>(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassMenuItem : com.mejdi14.liquidglass/GlassMenuEntry<#A> { // com.mejdi14.liquidglass/GlassMenuItem|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? = ..., kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? = ..., kotlin/Function0<kotlin/Unit>) // com.mejdi14.liquidglass/GlassMenuItem.<init>|<init>(1:0;kotlin.String;kotlin.Boolean;kotlin.Boolean;kotlin.Boolean;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Function0<kotlin.Unit>){}[0]
+
+    final val destructive // com.mejdi14.liquidglass/GlassMenuItem.destructive|{}destructive[0]
+        final fun <get-destructive>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.destructive.<get-destructive>|<get-destructive>(){}[0]
+    final val enabled // com.mejdi14.liquidglass/GlassMenuItem.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassMenuItem.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassMenuItem.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassMenuItem.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassMenuItem.label.<get-label>|<get-label>(){}[0]
+    final val leading // com.mejdi14.liquidglass/GlassMenuItem.leading|{}leading[0]
+        final fun <get-leading>(): kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? // com.mejdi14.liquidglass/GlassMenuItem.leading.<get-leading>|<get-leading>(){}[0]
+    final val onClick // com.mejdi14.liquidglass/GlassMenuItem.onClick|{}onClick[0]
+        final fun <get-onClick>(): kotlin/Function0<kotlin/Unit> // com.mejdi14.liquidglass/GlassMenuItem.onClick.<get-onClick>|<get-onClick>(){}[0]
+    final val separatorBefore // com.mejdi14.liquidglass/GlassMenuItem.separatorBefore|{}separatorBefore[0]
+        final fun <get-separatorBefore>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.separatorBefore.<get-separatorBefore>|<get-separatorBefore>(){}[0]
+    final val trailing // com.mejdi14.liquidglass/GlassMenuItem.trailing|{}trailing[0]
+        final fun <get-trailing>(): kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? // com.mejdi14.liquidglass/GlassMenuItem.trailing.<get-trailing>|<get-trailing>(){}[0]
+
+    final fun component1(): #A // com.mejdi14.liquidglass/GlassMenuItem.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassMenuItem.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.component3|component3(){}[0]
+    final fun component4(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.component4|component4(){}[0]
+    final fun component5(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.component5|component5(){}[0]
+    final fun component6(): kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? // com.mejdi14.liquidglass/GlassMenuItem.component6|component6(){}[0]
+    final fun component7(): kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? // com.mejdi14.liquidglass/GlassMenuItem.component7|component7(){}[0]
+    final fun component8(): kotlin/Function0<kotlin/Unit> // com.mejdi14.liquidglass/GlassMenuItem.component8|component8(){}[0]
+    final fun copy(#A = ..., kotlin/String = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? = ..., kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>? = ..., kotlin/Function0<kotlin/Unit> = ...): com.mejdi14.liquidglass/GlassMenuItem<#A> // com.mejdi14.liquidglass/GlassMenuItem.copy|copy(1:0;kotlin.String;kotlin.Boolean;kotlin.Boolean;kotlin.Boolean;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Function0<kotlin.Unit>){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuItem.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassMenuItem.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassMenuItem.toString|toString(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassMenuRadio : com.mejdi14.liquidglass/GlassMenuEntry<#A> { // com.mejdi14.liquidglass/GlassMenuRadio|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean, kotlin/Boolean = ..., kotlin/Function0<kotlin/Unit>) // com.mejdi14.liquidglass/GlassMenuRadio.<init>|<init>(1:0;kotlin.String;kotlin.Boolean;kotlin.Boolean;kotlin.Function0<kotlin.Unit>){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassMenuRadio.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuRadio.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassMenuRadio.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassMenuRadio.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassMenuRadio.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassMenuRadio.label.<get-label>|<get-label>(){}[0]
+    final val onClick // com.mejdi14.liquidglass/GlassMenuRadio.onClick|{}onClick[0]
+        final fun <get-onClick>(): kotlin/Function0<kotlin/Unit> // com.mejdi14.liquidglass/GlassMenuRadio.onClick.<get-onClick>|<get-onClick>(){}[0]
+    final val selected // com.mejdi14.liquidglass/GlassMenuRadio.selected|{}selected[0]
+        final fun <get-selected>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassMenuRadio.selected.<get-selected>|<get-selected>(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassSelectOption { // com.mejdi14.liquidglass/GlassSelectOption|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean = ..., kotlin/String? = ...) // com.mejdi14.liquidglass/GlassSelectOption.<init>|<init>(1:0;kotlin.String;kotlin.Boolean;kotlin.String?){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassSelectOption.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassSelectOption.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val group // com.mejdi14.liquidglass/GlassSelectOption.group|{}group[0]
+        final fun <get-group>(): kotlin/String? // com.mejdi14.liquidglass/GlassSelectOption.group.<get-group>|<get-group>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassSelectOption.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassSelectOption.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassSelectOption.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassSelectOption.label.<get-label>|<get-label>(){}[0]
+
+    final fun component1(): #A // com.mejdi14.liquidglass/GlassSelectOption.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassSelectOption.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean // com.mejdi14.liquidglass/GlassSelectOption.component3|component3(){}[0]
+    final fun component4(): kotlin/String? // com.mejdi14.liquidglass/GlassSelectOption.component4|component4(){}[0]
+    final fun copy(#A = ..., kotlin/String = ..., kotlin/Boolean = ..., kotlin/String? = ...): com.mejdi14.liquidglass/GlassSelectOption<#A> // com.mejdi14.liquidglass/GlassSelectOption.copy|copy(1:0;kotlin.String;kotlin.Boolean;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSelectOption.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSelectOption.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSelectOption.toString|toString(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassSubmenu : com.mejdi14.liquidglass/GlassMenuEntry<#A> { // com.mejdi14.liquidglass/GlassSubmenu|null[0]
+    constructor <init>(#A, kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassMenuEntry<#A>>, kotlin/Boolean = ...) // com.mejdi14.liquidglass/GlassSubmenu.<init>|<init>(1:0;kotlin.String;kotlin.collections.List<com.mejdi14.liquidglass.GlassMenuEntry<1:0>>;kotlin.Boolean){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassSubmenu.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassSubmenu.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val items // com.mejdi14.liquidglass/GlassSubmenu.items|{}items[0]
+        final fun <get-items>(): kotlin.collections/List<com.mejdi14.liquidglass/GlassMenuEntry<#A>> // com.mejdi14.liquidglass/GlassSubmenu.items.<get-items>|<get-items>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassSubmenu.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassSubmenu.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassSubmenu.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassSubmenu.label.<get-label>|<get-label>(){}[0]
+}
+
+final class <#A: kotlin/Any> com.mejdi14.liquidglass/GlassTab { // com.mejdi14.liquidglass/GlassTab|null[0]
+    constructor <init>(#A, kotlin/String, kotlin/Boolean = ...) // com.mejdi14.liquidglass/GlassTab.<init>|<init>(1:0;kotlin.String;kotlin.Boolean){}[0]
+
+    final val enabled // com.mejdi14.liquidglass/GlassTab.enabled|{}enabled[0]
+        final fun <get-enabled>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassTab.enabled.<get-enabled>|<get-enabled>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassTab.key|{}key[0]
+        final fun <get-key>(): #A // com.mejdi14.liquidglass/GlassTab.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassTab.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassTab.label.<get-label>|<get-label>(){}[0]
+
+    final fun component1(): #A // com.mejdi14.liquidglass/GlassTab.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassTab.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean // com.mejdi14.liquidglass/GlassTab.component3|component3(){}[0]
+    final fun copy(#A = ..., kotlin/String = ..., kotlin/Boolean = ...): com.mejdi14.liquidglass/GlassTab<#A> // com.mejdi14.liquidglass/GlassTab.copy|copy(1:0;kotlin.String;kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassTab.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassTab.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassTab.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassActionAttempt { // com.mejdi14.liquidglass/GlassActionAttempt|null[0]
+    final fun fail() // com.mejdi14.liquidglass/GlassActionAttempt.fail|fail(){}[0]
+    final fun succeed() // com.mejdi14.liquidglass/GlassActionAttempt.succeed|succeed(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassActionLabels { // com.mejdi14.liquidglass/GlassActionLabels|null[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String, kotlin/String) // com.mejdi14.liquidglass/GlassActionLabels.<init>|<init>(kotlin.String;kotlin.String;kotlin.String;kotlin.String){}[0]
+
+    final val failed // com.mejdi14.liquidglass/GlassActionLabels.failed|{}failed[0]
+        final fun <get-failed>(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.failed.<get-failed>|<get-failed>(){}[0]
+    final val idle // com.mejdi14.liquidglass/GlassActionLabels.idle|{}idle[0]
+        final fun <get-idle>(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.idle.<get-idle>|<get-idle>(){}[0]
+    final val pending // com.mejdi14.liquidglass/GlassActionLabels.pending|{}pending[0]
+        final fun <get-pending>(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.pending.<get-pending>|<get-pending>(){}[0]
+    final val succeeded // com.mejdi14.liquidglass/GlassActionLabels.succeeded|{}succeeded[0]
+        final fun <get-succeeded>(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.succeeded.<get-succeeded>|<get-succeeded>(){}[0]
+
+    final fun component1(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.component2|component2(){}[0]
+    final fun component3(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.component3|component3(){}[0]
+    final fun component4(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.component4|component4(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ...): com.mejdi14.liquidglass/GlassActionLabels // com.mejdi14.liquidglass/GlassActionLabels.copy|copy(kotlin.String;kotlin.String;kotlin.String;kotlin.String){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassActionLabels.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassActionLabels.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassActionLabels.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassActionState { // com.mejdi14.liquidglass/GlassActionState|null[0]
+    constructor <init>() // com.mejdi14.liquidglass/GlassActionState.<init>|<init>(){}[0]
+
+    final var status // com.mejdi14.liquidglass/GlassActionState.status|{}status[0]
+        final fun <get-status>(): com.mejdi14.liquidglass/GlassActionStatus // com.mejdi14.liquidglass/GlassActionState.status.<get-status>|<get-status>(){}[0]
+
+    final fun begin(): com.mejdi14.liquidglass/GlassActionAttempt? // com.mejdi14.liquidglass/GlassActionState.begin|begin(){}[0]
+    final fun reset() // com.mejdi14.liquidglass/GlassActionState.reset|reset(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassDate { // com.mejdi14.liquidglass/GlassDate|null[0]
+    constructor <init>(kotlin/Int, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassDate.<init>|<init>(kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+
+    final val day // com.mejdi14.liquidglass/GlassDate.day|{}day[0]
+        final fun <get-day>(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.day.<get-day>|<get-day>(){}[0]
+    final val month // com.mejdi14.liquidglass/GlassDate.month|{}month[0]
+        final fun <get-month>(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.month.<get-month>|<get-month>(){}[0]
+    final val year // com.mejdi14.liquidglass/GlassDate.year|{}year[0]
+        final fun <get-year>(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.year.<get-year>|<get-year>(){}[0]
+
+    final fun component1(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.component1|component1(){}[0]
+    final fun component2(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.component2|component2(){}[0]
+    final fun component3(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.component3|component3(){}[0]
+    final fun copy(kotlin/Int = ..., kotlin/Int = ..., kotlin/Int = ...): com.mejdi14.liquidglass/GlassDate // com.mejdi14.liquidglass/GlassDate.copy|copy(kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassDate.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassDate.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassDate.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassMaterial { // com.mejdi14.liquidglass/GlassMaterial|null[0]
+    constructor <init>(androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.graphics/Color = ..., kotlin/Float = ..., androidx.compose.ui.geometry/Offset = ...) // com.mejdi14.liquidglass/GlassMaterial.<init>|<init>(androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp;androidx.compose.ui.graphics.Color;kotlin.Float;androidx.compose.ui.geometry.Offset){}[0]
+
+    final val blur // com.mejdi14.liquidglass/GlassMaterial.blur|{}blur[0]
+        final fun <get-blur>(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.blur.<get-blur>|<get-blur>(){}[0]
+    final val cornerRadius // com.mejdi14.liquidglass/GlassMaterial.cornerRadius|{}cornerRadius[0]
+        final fun <get-cornerRadius>(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.cornerRadius.<get-cornerRadius>|<get-cornerRadius>(){}[0]
+    final val edgeWidth // com.mejdi14.liquidglass/GlassMaterial.edgeWidth|{}edgeWidth[0]
+        final fun <get-edgeWidth>(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.edgeWidth.<get-edgeWidth>|<get-edgeWidth>(){}[0]
+    final val highlight // com.mejdi14.liquidglass/GlassMaterial.highlight|{}highlight[0]
+        final fun <get-highlight>(): kotlin/Float // com.mejdi14.liquidglass/GlassMaterial.highlight.<get-highlight>|<get-highlight>(){}[0]
+    final val lightDirection // com.mejdi14.liquidglass/GlassMaterial.lightDirection|{}lightDirection[0]
+        final fun <get-lightDirection>(): androidx.compose.ui.geometry/Offset // com.mejdi14.liquidglass/GlassMaterial.lightDirection.<get-lightDirection>|<get-lightDirection>(){}[0]
+    final val refraction // com.mejdi14.liquidglass/GlassMaterial.refraction|{}refraction[0]
+        final fun <get-refraction>(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.refraction.<get-refraction>|<get-refraction>(){}[0]
+    final val tint // com.mejdi14.liquidglass/GlassMaterial.tint|{}tint[0]
+        final fun <get-tint>(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassMaterial.tint.<get-tint>|<get-tint>(){}[0]
+
+    final fun component1(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.component1|component1(){}[0]
+    final fun component2(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.component2|component2(){}[0]
+    final fun component3(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.component3|component3(){}[0]
+    final fun component4(): androidx.compose.ui.unit/Dp // com.mejdi14.liquidglass/GlassMaterial.component4|component4(){}[0]
+    final fun component5(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassMaterial.component5|component5(){}[0]
+    final fun component6(): kotlin/Float // com.mejdi14.liquidglass/GlassMaterial.component6|component6(){}[0]
+    final fun component7(): androidx.compose.ui.geometry/Offset // com.mejdi14.liquidglass/GlassMaterial.component7|component7(){}[0]
+    final fun copy(androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.unit/Dp = ..., androidx.compose.ui.graphics/Color = ..., kotlin/Float = ..., androidx.compose.ui.geometry/Offset = ...): com.mejdi14.liquidglass/GlassMaterial // com.mejdi14.liquidglass/GlassMaterial.copy|copy(androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp;androidx.compose.ui.graphics.Color;kotlin.Float;androidx.compose.ui.geometry.Offset){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassMaterial.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassMaterial.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassMaterial.toString|toString(){}[0]
+
+    final object Companion { // com.mejdi14.liquidglass/GlassMaterial.Companion|null[0]
+        final val Clear // com.mejdi14.liquidglass/GlassMaterial.Companion.Clear|{}Clear[0]
+            final fun <get-Clear>(): com.mejdi14.liquidglass/GlassMaterial // com.mejdi14.liquidglass/GlassMaterial.Companion.Clear.<get-Clear>|<get-Clear>(){}[0]
+        final val Frosted // com.mejdi14.liquidglass/GlassMaterial.Companion.Frosted|{}Frosted[0]
+            final fun <get-Frosted>(): com.mejdi14.liquidglass/GlassMaterial // com.mejdi14.liquidglass/GlassMaterial.Companion.Frosted.<get-Frosted>|<get-Frosted>(){}[0]
+        final val Hybrid // com.mejdi14.liquidglass/GlassMaterial.Companion.Hybrid|{}Hybrid[0]
+            final fun <get-Hybrid>(): com.mejdi14.liquidglass/GlassMaterial // com.mejdi14.liquidglass/GlassMaterial.Companion.Hybrid.<get-Hybrid>|<get-Hybrid>(){}[0]
+        final val Tinted // com.mejdi14.liquidglass/GlassMaterial.Companion.Tinted|{}Tinted[0]
+            final fun <get-Tinted>(): com.mejdi14.liquidglass/GlassMaterial // com.mejdi14.liquidglass/GlassMaterial.Companion.Tinted.<get-Tinted>|<get-Tinted>(){}[0]
+    }
+}
+
+final class com.mejdi14.liquidglass/GlassPreferences { // com.mejdi14.liquidglass/GlassPreferences|null[0]
+    constructor <init>(kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Boolean = ...) // com.mejdi14.liquidglass/GlassPreferences.<init>|<init>(kotlin.Boolean;kotlin.Boolean;kotlin.Boolean){}[0]
+
+    final val forceFallback // com.mejdi14.liquidglass/GlassPreferences.forceFallback|{}forceFallback[0]
+        final fun <get-forceFallback>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.forceFallback.<get-forceFallback>|<get-forceFallback>(){}[0]
+    final val reducedMotion // com.mejdi14.liquidglass/GlassPreferences.reducedMotion|{}reducedMotion[0]
+        final fun <get-reducedMotion>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.reducedMotion.<get-reducedMotion>|<get-reducedMotion>(){}[0]
+    final val reducedTransparency // com.mejdi14.liquidglass/GlassPreferences.reducedTransparency|{}reducedTransparency[0]
+        final fun <get-reducedTransparency>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.reducedTransparency.<get-reducedTransparency>|<get-reducedTransparency>(){}[0]
+
+    final fun component1(): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.component1|component1(){}[0]
+    final fun component2(): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.component3|component3(){}[0]
+    final fun copy(kotlin/Boolean = ..., kotlin/Boolean = ..., kotlin/Boolean = ...): com.mejdi14.liquidglass/GlassPreferences // com.mejdi14.liquidglass/GlassPreferences.copy|copy(kotlin.Boolean;kotlin.Boolean;kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassPreferences.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassPreferences.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassPreferences.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassPress { // com.mejdi14.liquidglass/GlassPress|null[0]
+    constructor <init>(androidx.compose.ui.geometry/Offset = ..., kotlin/Float = ...) // com.mejdi14.liquidglass/GlassPress.<init>|<init>(androidx.compose.ui.geometry.Offset;kotlin.Float){}[0]
+
+    final val position // com.mejdi14.liquidglass/GlassPress.position|{}position[0]
+        final fun <get-position>(): androidx.compose.ui.geometry/Offset // com.mejdi14.liquidglass/GlassPress.position.<get-position>|<get-position>(){}[0]
+    final val progress // com.mejdi14.liquidglass/GlassPress.progress|{}progress[0]
+        final fun <get-progress>(): kotlin/Float // com.mejdi14.liquidglass/GlassPress.progress.<get-progress>|<get-progress>(){}[0]
+
+    final fun component1(): androidx.compose.ui.geometry/Offset // com.mejdi14.liquidglass/GlassPress.component1|component1(){}[0]
+    final fun component2(): kotlin/Float // com.mejdi14.liquidglass/GlassPress.component2|component2(){}[0]
+    final fun copy(androidx.compose.ui.geometry/Offset = ..., kotlin/Float = ...): com.mejdi14.liquidglass/GlassPress // com.mejdi14.liquidglass/GlassPress.copy|copy(androidx.compose.ui.geometry.Offset;kotlin.Float){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassPress.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassPress.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassPress.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassReelValue { // com.mejdi14.liquidglass/GlassReelValue|null[0]
+    constructor <init>(com.mejdi14.liquidglass/GlassDate? = ..., com.mejdi14.liquidglass/GlassTime? = ...) // com.mejdi14.liquidglass/GlassReelValue.<init>|<init>(com.mejdi14.liquidglass.GlassDate?;com.mejdi14.liquidglass.GlassTime?){}[0]
+
+    final val date // com.mejdi14.liquidglass/GlassReelValue.date|{}date[0]
+        final fun <get-date>(): com.mejdi14.liquidglass/GlassDate? // com.mejdi14.liquidglass/GlassReelValue.date.<get-date>|<get-date>(){}[0]
+    final val time // com.mejdi14.liquidglass/GlassReelValue.time|{}time[0]
+        final fun <get-time>(): com.mejdi14.liquidglass/GlassTime? // com.mejdi14.liquidglass/GlassReelValue.time.<get-time>|<get-time>(){}[0]
+
+    final fun component1(): com.mejdi14.liquidglass/GlassDate? // com.mejdi14.liquidglass/GlassReelValue.component1|component1(){}[0]
+    final fun component2(): com.mejdi14.liquidglass/GlassTime? // com.mejdi14.liquidglass/GlassReelValue.component2|component2(){}[0]
+    final fun copy(com.mejdi14.liquidglass/GlassDate? = ..., com.mejdi14.liquidglass/GlassTime? = ...): com.mejdi14.liquidglass/GlassReelValue // com.mejdi14.liquidglass/GlassReelValue.copy|copy(com.mejdi14.liquidglass.GlassDate?;com.mejdi14.liquidglass.GlassTime?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassReelValue.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassReelValue.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassReelValue.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassSearchItem { // com.mejdi14.liquidglass/GlassSearchItem|null[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ...) // com.mejdi14.liquidglass/GlassSearchItem.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?){}[0]
+
+    final val description // com.mejdi14.liquidglass/GlassSearchItem.description|{}description[0]
+        final fun <get-description>(): kotlin/String? // com.mejdi14.liquidglass/GlassSearchItem.description.<get-description>|<get-description>(){}[0]
+    final val key // com.mejdi14.liquidglass/GlassSearchItem.key|{}key[0]
+        final fun <get-key>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchItem.key.<get-key>|<get-key>(){}[0]
+    final val label // com.mejdi14.liquidglass/GlassSearchItem.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchItem.label.<get-label>|<get-label>(){}[0]
+
+    final fun component1(): kotlin/String // com.mejdi14.liquidglass/GlassSearchItem.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassSearchItem.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // com.mejdi14.liquidglass/GlassSearchItem.component3|component3(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ...): com.mejdi14.liquidglass/GlassSearchItem // com.mejdi14.liquidglass/GlassSearchItem.copy|copy(kotlin.String;kotlin.String;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchItem.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchItem.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchItem.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassSearchStrings { // com.mejdi14.liquidglass/GlassSearchStrings|null[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String, kotlin/String) // com.mejdi14.liquidglass/GlassSearchStrings.<init>|<init>(kotlin.String;kotlin.String;kotlin.String;kotlin.String){}[0]
+
+    final val clear // com.mejdi14.liquidglass/GlassSearchStrings.clear|{}clear[0]
+        final fun <get-clear>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.clear.<get-clear>|<get-clear>(){}[0]
+    final val empty // com.mejdi14.liquidglass/GlassSearchStrings.empty|{}empty[0]
+        final fun <get-empty>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.empty.<get-empty>|<get-empty>(){}[0]
+    final val error // com.mejdi14.liquidglass/GlassSearchStrings.error|{}error[0]
+        final fun <get-error>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.error.<get-error>|<get-error>(){}[0]
+    final val loading // com.mejdi14.liquidglass/GlassSearchStrings.loading|{}loading[0]
+        final fun <get-loading>(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.loading.<get-loading>|<get-loading>(){}[0]
+
+    final fun component1(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.component1|component1(){}[0]
+    final fun component2(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.component2|component2(){}[0]
+    final fun component3(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.component3|component3(){}[0]
+    final fun component4(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.component4|component4(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String = ..., kotlin/String = ...): com.mejdi14.liquidglass/GlassSearchStrings // com.mejdi14.liquidglass/GlassSearchStrings.copy|copy(kotlin.String;kotlin.String;kotlin.String;kotlin.String){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSearchStrings.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSearchStrings.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSearchStrings.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassSweepColors { // com.mejdi14.liquidglass/GlassSweepColors|null[0]
+    constructor <init>(androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ...) // com.mejdi14.liquidglass/GlassSweepColors.<init>|<init>(androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color){}[0]
+
+    final val deep // com.mejdi14.liquidglass/GlassSweepColors.deep|{}deep[0]
+        final fun <get-deep>(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.deep.<get-deep>|<get-deep>(){}[0]
+    final val light // com.mejdi14.liquidglass/GlassSweepColors.light|{}light[0]
+        final fun <get-light>(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.light.<get-light>|<get-light>(){}[0]
+    final val pale // com.mejdi14.liquidglass/GlassSweepColors.pale|{}pale[0]
+        final fun <get-pale>(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.pale.<get-pale>|<get-pale>(){}[0]
+    final val vivid // com.mejdi14.liquidglass/GlassSweepColors.vivid|{}vivid[0]
+        final fun <get-vivid>(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.vivid.<get-vivid>|<get-vivid>(){}[0]
+
+    final fun component1(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.component1|component1(){}[0]
+    final fun component2(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.component2|component2(){}[0]
+    final fun component3(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.component3|component3(){}[0]
+    final fun component4(): androidx.compose.ui.graphics/Color // com.mejdi14.liquidglass/GlassSweepColors.component4|component4(){}[0]
+    final fun copy(androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ...): com.mejdi14.liquidglass/GlassSweepColors // com.mejdi14.liquidglass/GlassSweepColors.copy|copy(androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassSweepColors.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassSweepColors.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassSweepColors.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassSweepRequest { // com.mejdi14.liquidglass/GlassSweepRequest|null[0]
+    final fun fail() // com.mejdi14.liquidglass/GlassSweepRequest.fail|fail(){}[0]
+    final fun succeed() // com.mejdi14.liquidglass/GlassSweepRequest.succeed|succeed(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassSweepState { // com.mejdi14.liquidglass/GlassSweepState|null[0]
+    constructor <init>() // com.mejdi14.liquidglass/GlassSweepState.<init>|<init>(){}[0]
+
+    final val isRunning // com.mejdi14.liquidglass/GlassSweepState.isRunning|{}isRunning[0]
+        final fun <get-isRunning>(): kotlin/Boolean // com.mejdi14.liquidglass/GlassSweepState.isRunning.<get-isRunning>|<get-isRunning>(){}[0]
+
+    final var progress // com.mejdi14.liquidglass/GlassSweepState.progress|{}progress[0]
+        final fun <get-progress>(): kotlin/Float // com.mejdi14.liquidglass/GlassSweepState.progress.<get-progress>|<get-progress>(){}[0]
+
+    final fun begin(com.mejdi14.liquidglass/GlassSweepOrigin = ..., com.mejdi14.liquidglass/GlassSweepColors = ..., kotlin/Function0<kotlin/Unit>): com.mejdi14.liquidglass/GlassSweepRequest? // com.mejdi14.liquidglass/GlassSweepState.begin|begin(com.mejdi14.liquidglass.GlassSweepOrigin;com.mejdi14.liquidglass.GlassSweepColors;kotlin.Function0<kotlin.Unit>){}[0]
+    final fun cancel() // com.mejdi14.liquidglass/GlassSweepState.cancel|cancel(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassTime { // com.mejdi14.liquidglass/GlassTime|null[0]
+    constructor <init>(kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassTime.<init>|<init>(kotlin.Int;kotlin.Int){}[0]
+
+    final val hour // com.mejdi14.liquidglass/GlassTime.hour|{}hour[0]
+        final fun <get-hour>(): kotlin/Int // com.mejdi14.liquidglass/GlassTime.hour.<get-hour>|<get-hour>(){}[0]
+    final val minute // com.mejdi14.liquidglass/GlassTime.minute|{}minute[0]
+        final fun <get-minute>(): kotlin/Int // com.mejdi14.liquidglass/GlassTime.minute.<get-minute>|<get-minute>(){}[0]
+
+    final fun component1(): kotlin/Int // com.mejdi14.liquidglass/GlassTime.component1|component1(){}[0]
+    final fun component2(): kotlin/Int // com.mejdi14.liquidglass/GlassTime.component2|component2(){}[0]
+    final fun copy(kotlin/Int = ..., kotlin/Int = ...): com.mejdi14.liquidglass/GlassTime // com.mejdi14.liquidglass/GlassTime.copy|copy(kotlin.Int;kotlin.Int){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.mejdi14.liquidglass/GlassTime.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.mejdi14.liquidglass/GlassTime.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.mejdi14.liquidglass/GlassTime.toString|toString(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassToastAction { // com.mejdi14.liquidglass/GlassToastAction|null[0]
+    constructor <init>(kotlin/String, kotlin/Function0<kotlin/Unit>) // com.mejdi14.liquidglass/GlassToastAction.<init>|<init>(kotlin.String;kotlin.Function0<kotlin.Unit>){}[0]
+
+    final val label // com.mejdi14.liquidglass/GlassToastAction.label|{}label[0]
+        final fun <get-label>(): kotlin/String // com.mejdi14.liquidglass/GlassToastAction.label.<get-label>|<get-label>(){}[0]
+    final val onClick // com.mejdi14.liquidglass/GlassToastAction.onClick|{}onClick[0]
+        final fun <get-onClick>(): kotlin/Function0<kotlin/Unit> // com.mejdi14.liquidglass/GlassToastAction.onClick.<get-onClick>|<get-onClick>(){}[0]
+}
+
+final class com.mejdi14.liquidglass/GlassToastState { // com.mejdi14.liquidglass/GlassToastState|null[0]
+    constructor <init>(kotlin/Int = ...) // com.mejdi14.liquidglass/GlassToastState.<init>|<init>(kotlin.Int){}[0]
+
+    final val size // com.mejdi14.liquidglass/GlassToastState.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // com.mejdi14.liquidglass/GlassToastState.size.<get-size>|<get-size>(){}[0]
+
+    final fun dismiss(kotlin/Long): kotlin/Boolean // com.mejdi14.liquidglass/GlassToastState.dismiss|dismiss(kotlin.Long){}[0]
+    final fun dismissAll() // com.mejdi14.liquidglass/GlassToastState.dismissAll|dismissAll(){}[0]
+    final fun show(kotlin/String, kotlin/Long = ..., kotlin/Boolean = ..., com.mejdi14.liquidglass/GlassToastAction? = ...): kotlin/Long // com.mejdi14.liquidglass/GlassToastState.show|show(kotlin.String;kotlin.Long;kotlin.Boolean;com.mejdi14.liquidglass.GlassToastAction?){}[0]
+    final fun update(kotlin/Long, kotlin/String, kotlin/Long = ..., kotlin/Boolean = ..., com.mejdi14.liquidglass/GlassToastAction? = ...): kotlin/Boolean // com.mejdi14.liquidglass/GlassToastState.update|update(kotlin.Long;kotlin.String;kotlin.Long;kotlin.Boolean;com.mejdi14.liquidglass.GlassToastAction?){}[0]
+}
+
+final val com.mejdi14.liquidglass/LocalGlassMaterial // com.mejdi14.liquidglass/LocalGlassMaterial|{}LocalGlassMaterial[0]
+    final fun <get-LocalGlassMaterial>(): androidx.compose.runtime/ProvidableCompositionLocal<com.mejdi14.liquidglass/GlassMaterial> // com.mejdi14.liquidglass/LocalGlassMaterial.<get-LocalGlassMaterial>|<get-LocalGlassMaterial>(){}[0]
+final val com.mejdi14.liquidglass/LocalGlassPreferences // com.mejdi14.liquidglass/LocalGlassPreferences|{}LocalGlassPreferences[0]
+    final fun <get-LocalGlassPreferences>(): androidx.compose.runtime/ProvidableCompositionLocal<com.mejdi14.liquidglass/GlassPreferences> // com.mejdi14.liquidglass/LocalGlassPreferences.<get-LocalGlassPreferences>|<get-LocalGlassPreferences>(){}[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassAccordionItem$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassAccordionItem$stableprop|#static{}com_mejdi14_liquidglass_GlassAccordionItem$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionAttempt$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionAttempt$stableprop|#static{}com_mejdi14_liquidglass_GlassActionAttempt$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionLabels$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionLabels$stableprop|#static{}com_mejdi14_liquidglass_GlassActionLabels$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionState$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionState$stableprop|#static{}com_mejdi14_liquidglass_GlassActionState$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassButtonAction$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassButtonAction$stableprop|#static{}com_mejdi14_liquidglass_GlassButtonAction$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassDate$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassDate$stableprop|#static{}com_mejdi14_liquidglass_GlassDate$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMaterial$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMaterial$stableprop|#static{}com_mejdi14_liquidglass_GlassMaterial$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuCheck$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuCheck$stableprop|#static{}com_mejdi14_liquidglass_GlassMenuCheck$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuGroup$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuGroup$stableprop|#static{}com_mejdi14_liquidglass_GlassMenuGroup$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuItem$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuItem$stableprop|#static{}com_mejdi14_liquidglass_GlassMenuItem$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuRadio$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuRadio$stableprop|#static{}com_mejdi14_liquidglass_GlassMenuRadio$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPreferences$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPreferences$stableprop|#static{}com_mejdi14_liquidglass_GlassPreferences$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPress$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPress$stableprop|#static{}com_mejdi14_liquidglass_GlassPress$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassReelValue$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassReelValue$stableprop|#static{}com_mejdi14_liquidglass_GlassReelValue$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchItem$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchItem$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchItem$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Error$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Error$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchResults_Error$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Loading$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Loading$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchResults_Loading$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Ready$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Ready$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchResults_Ready$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Provider$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Provider$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchSource_Provider$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Supplied$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Supplied$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchSource_Supplied$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchStrings$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchStrings$stableprop|#static{}com_mejdi14_liquidglass_GlassSearchStrings$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSelectOption$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSelectOption$stableprop|#static{}com_mejdi14_liquidglass_GlassSelectOption$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSubmenu$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSubmenu$stableprop|#static{}com_mejdi14_liquidglass_GlassSubmenu$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepColors$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepColors$stableprop|#static{}com_mejdi14_liquidglass_GlassSweepColors$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepRequest$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepRequest$stableprop|#static{}com_mejdi14_liquidglass_GlassSweepRequest$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepState$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepState$stableprop|#static{}com_mejdi14_liquidglass_GlassSweepState$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTab$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTab$stableprop|#static{}com_mejdi14_liquidglass_GlassTab$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTime$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTime$stableprop|#static{}com_mejdi14_liquidglass_GlassTime$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastAction$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastAction$stableprop|#static{}com_mejdi14_liquidglass_GlassToastAction$stableprop[0]
+final val com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastState$stableprop // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastState$stableprop|#static{}com_mejdi14_liquidglass_GlassToastState$stableprop[0]
+
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassAccordion(kotlin.collections/List<com.mejdi14.liquidglass/GlassAccordionItem<#A>>, kotlin.collections/Set<#A>, kotlin/Function1<kotlin.collections/Set<#A>, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, kotlin/Boolean, com.mejdi14.liquidglass/GlassAccordionStyle?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function4<androidx.compose.foundation.layout/ColumnScope, com.mejdi14.liquidglass/GlassAccordionItem<#A>, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassAccordion|GlassAccordion(kotlin.collections.List<com.mejdi14.liquidglass.GlassAccordionItem<0:0>>;kotlin.collections.Set<0:0>;kotlin.Function1<kotlin.collections.Set<0:0>,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;kotlin.Boolean;com.mejdi14.liquidglass.GlassAccordionStyle?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function4<androidx.compose.foundation.layout.ColumnScope,com.mejdi14.liquidglass.GlassAccordionItem<0:0>,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassButtonGroup(kotlin.collections/List<com.mejdi14.liquidglass/GlassButtonAction<#A>>, androidx.compose.ui/Modifier?, androidx.compose.foundation.gestures/Orientation?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassButtonGroup|GlassButtonGroup(kotlin.collections.List<com.mejdi14.liquidglass.GlassButtonAction<0:0>>;androidx.compose.ui.Modifier?;androidx.compose.foundation.gestures.Orientation?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassDropdownMenu(kotlin/Boolean, kotlin/Function1<com.mejdi14.liquidglass/GlassMenuDismissReason, kotlin/Unit>, kotlin.collections/List<com.mejdi14.liquidglass/GlassMenuItem<#A>>, androidx.compose.ui/Modifier?, kotlin/Function0<androidx.compose.ui.geometry/Rect?>?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassDropdownMenu|GlassDropdownMenu(kotlin.Boolean;kotlin.Function1<com.mejdi14.liquidglass.GlassMenuDismissReason,kotlin.Unit>;kotlin.collections.List<com.mejdi14.liquidglass.GlassMenuItem<0:0>>;androidx.compose.ui.Modifier?;kotlin.Function0<androidx.compose.ui.geometry.Rect?>?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassMenu(kotlin/Boolean, kotlin/Function1<com.mejdi14.liquidglass/GlassMenuDismissReason, kotlin/Unit>, kotlin.collections/List<com.mejdi14.liquidglass/GlassMenuEntry<#A>>, androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassMenu|GlassMenu(kotlin.Boolean;kotlin.Function1<com.mejdi14.liquidglass.GlassMenuDismissReason,kotlin.Unit>;kotlin.collections.List<com.mejdi14.liquidglass.GlassMenuEntry<0:0>>;androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassSelect(kotlin.collections/List<com.mejdi14.liquidglass/GlassSelectOption<#A>>, #A?, kotlin/Function1<#A, kotlin/Unit>, kotlin/String, androidx.compose.ui/Modifier?, kotlin/Boolean, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSelect|GlassSelect(kotlin.collections.List<com.mejdi14.liquidglass.GlassSelectOption<0:0>>;0:0?;kotlin.Function1<0:0,kotlin.Unit>;kotlin.String;androidx.compose.ui.Modifier?;kotlin.Boolean;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassTabBar(kotlin.collections/List<com.mejdi14.liquidglass/GlassTab<#A>>, #A?, kotlin/Function1<#A, kotlin/Unit>, androidx.compose.ui/Modifier?, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function4<com.mejdi14.liquidglass/GlassTab<#A>, androidx.compose.ui.graphics/Color, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassTabBar|GlassTabBar(kotlin.collections.List<com.mejdi14.liquidglass.GlassTab<0:0>>;0:0?;kotlin.Function1<0:0,kotlin.Unit>;androidx.compose.ui.Modifier?;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function4<com.mejdi14.liquidglass.GlassTab<0:0>,androidx.compose.ui.graphics.Color,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> com.mejdi14.liquidglass/GlassTabs(kotlin.collections/List<com.mejdi14.liquidglass/GlassTab<#A>>, #A?, kotlin/Function1<#A, kotlin/Unit>, androidx.compose.ui/Modifier?, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function3<com.mejdi14.liquidglass/GlassTab<#A>, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassTabs|GlassTabs(kotlin.collections.List<com.mejdi14.liquidglass.GlassTab<0:0>>;0:0?;kotlin.Function1<0:0,kotlin.Unit>;androidx.compose.ui.Modifier?;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function3<com.mejdi14.liquidglass.GlassTab<0:0>,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any>}[0]
+final fun com.mejdi14.liquidglass/GlassActionButton(com.mejdi14.liquidglass/GlassActionState, com.mejdi14.liquidglass/GlassActionLabels, kotlin/Function1<com.mejdi14.liquidglass/GlassActionAttempt, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, com.mejdi14.liquidglass/GlassMaterial?, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassActionButton|GlassActionButton(com.mejdi14.liquidglass.GlassActionState;com.mejdi14.liquidglass.GlassActionLabels;kotlin.Function1<com.mejdi14.liquidglass.GlassActionAttempt,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;com.mejdi14.liquidglass.GlassMaterial?;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassBackdrop(androidx.compose.ui/Modifier?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassBackdrop|GlassBackdrop(androidx.compose.ui.Modifier?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassBadge(kotlin/String, androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassBadgeSeparator?, androidx.compose.ui.graphics/Color, kotlin/Float, androidx.compose.ui.text/TextStyle?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassBadge|GlassBadge(kotlin.String;androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassBadgeSeparator?;androidx.compose.ui.graphics.Color;kotlin.Float;androidx.compose.ui.text.TextStyle?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassButton(kotlin/Function0<kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, com.mejdi14.liquidglass/GlassMaterial?, androidx.compose.foundation.layout/PaddingValues?, androidx.compose.foundation.interaction/MutableInteractionSource?, kotlin/String?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function3<androidx.compose.foundation.layout/RowScope, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassButton|GlassButton(kotlin.Function0<kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;com.mejdi14.liquidglass.GlassMaterial?;androidx.compose.foundation.layout.PaddingValues?;androidx.compose.foundation.interaction.MutableInteractionSource?;kotlin.String?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function3<androidx.compose.foundation.layout.RowScope,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassCard(androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, androidx.compose.ui.unit/Dp, androidx.compose.foundation.layout/PaddingValues?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function3<androidx.compose.foundation.layout/ColumnScope, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassCard|GlassCard(androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;androidx.compose.ui.unit.Dp;androidx.compose.foundation.layout.PaddingValues?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function3<androidx.compose.foundation.layout.ColumnScope,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassCheckbox(kotlin/Boolean, kotlin/Function1<kotlin/Boolean, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, kotlin/String?, kotlin/String?, com.mejdi14.liquidglass/GlassCheckboxShape?, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassCheckbox|GlassCheckbox(kotlin.Boolean;kotlin.Function1<kotlin.Boolean,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;kotlin.String?;kotlin.String?;com.mejdi14.liquidglass.GlassCheckboxShape?;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassDateReel(com.mejdi14.liquidglass/GlassReelValue, kotlin/Function1<com.mejdi14.liquidglass/GlassReelValue, kotlin/Unit>, androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassReelValue?, com.mejdi14.liquidglass/GlassReelValue?, kotlin/Int, com.mejdi14.liquidglass/GlassHourCycle?, com.mejdi14.liquidglass/GlassDateOrder?, kotlin/Boolean, kotlin/Function1<com.mejdi14.liquidglass/GlassReelField, kotlin/String>?, kotlin/Function2<com.mejdi14.liquidglass/GlassReelField, kotlin/Int, kotlin/String>?, com.mejdi14.liquidglass/GlassMaterial?, com.mejdi14.liquidglass/GlassPreferences?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassDateReel|GlassDateReel(com.mejdi14.liquidglass.GlassReelValue;kotlin.Function1<com.mejdi14.liquidglass.GlassReelValue,kotlin.Unit>;androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassReelValue?;com.mejdi14.liquidglass.GlassReelValue?;kotlin.Int;com.mejdi14.liquidglass.GlassHourCycle?;com.mejdi14.liquidglass.GlassDateOrder?;kotlin.Boolean;kotlin.Function1<com.mejdi14.liquidglass.GlassReelField,kotlin.String>?;kotlin.Function2<com.mejdi14.liquidglass.GlassReelField,kotlin.Int,kotlin.String>?;com.mejdi14.liquidglass.GlassMaterial?;com.mejdi14.liquidglass.GlassPreferences?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassDialog(kotlin/Boolean, kotlin/Function1<com.mejdi14.liquidglass/GlassDialogDismissReason, kotlin/Unit>, kotlin/String, kotlin/String, kotlin/String, kotlin/Function0<kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, kotlin/Boolean, kotlin/Boolean, androidx.compose.ui.focus/FocusRequester?, androidx.compose.ui.focus/FocusRequester?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassDialog|GlassDialog(kotlin.Boolean;kotlin.Function1<com.mejdi14.liquidglass.GlassDialogDismissReason,kotlin.Unit>;kotlin.String;kotlin.String;kotlin.String;kotlin.Function0<kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;kotlin.Boolean;kotlin.Boolean;androidx.compose.ui.focus.FocusRequester?;androidx.compose.ui.focus.FocusRequester?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassInput(androidx.compose.foundation.text.input/TextFieldState, kotlin/String, androidx.compose.ui/Modifier?, kotlin/String?, kotlin/Function0<kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, kotlin/String?, kotlin/Int, kotlin/Boolean, kotlin/Boolean, androidx.compose.foundation.text/KeyboardOptions?, androidx.compose.foundation.text.input/KeyboardActionHandler?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassInput|GlassInput(androidx.compose.foundation.text.input.TextFieldState;kotlin.String;androidx.compose.ui.Modifier?;kotlin.String?;kotlin.Function0<kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.String?;kotlin.Int;kotlin.Boolean;kotlin.Boolean;androidx.compose.foundation.text.KeyboardOptions?;androidx.compose.foundation.text.input.KeyboardActionHandler?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassMenuShortcut(kotlin/String, androidx.compose.runtime/Composer?, kotlin/Int) // com.mejdi14.liquidglass/GlassMenuShortcut|GlassMenuShortcut(kotlin.String;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassOverlayHost(androidx.compose.ui/Modifier?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassOverlayHost|GlassOverlayHost(androidx.compose.ui.Modifier?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassPopover(kotlin/Boolean, kotlin/Function0<kotlin/Unit>, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassPopover|GlassPopover(kotlin.Boolean;kotlin.Function0<kotlin.Unit>;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSearch(androidx.compose.foundation.text.input/TextFieldState, kotlin/String, kotlin.collections/List<com.mejdi14.liquidglass/GlassSearchSource>, com.mejdi14.liquidglass/GlassSearchStrings, kotlin/Function2<kotlin/String, com.mejdi14.liquidglass/GlassSearchItem, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, com.mejdi14.liquidglass/GlassMaterial?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSearch|GlassSearch(androidx.compose.foundation.text.input.TextFieldState;kotlin.String;kotlin.collections.List<com.mejdi14.liquidglass.GlassSearchSource>;com.mejdi14.liquidglass.GlassSearchStrings;kotlin.Function2<kotlin.String,com.mejdi14.liquidglass.GlassSearchItem,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;com.mejdi14.liquidglass.GlassMaterial?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSlideToConfirm(com.mejdi14.liquidglass/GlassActionState, com.mejdi14.liquidglass/GlassActionLabels, kotlin/Function1<com.mejdi14.liquidglass/GlassActionAttempt, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, kotlin/Float, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSlideToConfirm|GlassSlideToConfirm(com.mejdi14.liquidglass.GlassActionState;com.mejdi14.liquidglass.GlassActionLabels;kotlin.Function1<com.mejdi14.liquidglass.GlassActionAttempt,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;kotlin.Float;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSlider(kotlin/Float, kotlin/Function1<kotlin/Float, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, kotlin.ranges/ClosedFloatingPointRange<kotlin/Float>?, kotlin/Int, kotlin/Function0<kotlin/Unit>?, kotlin/String?, kotlin/Function1<kotlin/Float, kotlin/String>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSlider|GlassSlider(kotlin.Float;kotlin.Function1<kotlin.Float,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;kotlin.ranges.ClosedFloatingPointRange<kotlin.Float>?;kotlin.Int;kotlin.Function0<kotlin.Unit>?;kotlin.String?;kotlin.Function1<kotlin.Float,kotlin.String>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSurface(androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, com.mejdi14.liquidglass/GlassPreferences?, androidx.compose.ui.unit/Dp, kotlin/Boolean, kotlin/Function0<com.mejdi14.liquidglass/GlassPress?>?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSurface|GlassSurface(androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;com.mejdi14.liquidglass.GlassPreferences?;androidx.compose.ui.unit.Dp;kotlin.Boolean;kotlin.Function0<com.mejdi14.liquidglass.GlassPress?>?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSurface(androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, com.mejdi14.liquidglass/GlassPreferences?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSurface|GlassSurface(androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;com.mejdi14.liquidglass.GlassPreferences?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSurface(androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, com.mejdi14.liquidglass/GlassPreferences?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSurface|GlassSurface(androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;com.mejdi14.liquidglass.GlassPreferences?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSweep(com.mejdi14.liquidglass/GlassSweepState, androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassPreferences?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSweep|GlassSweep(com.mejdi14.liquidglass.GlassSweepState;androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassPreferences?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassSwitch(kotlin/Boolean, kotlin/Function1<kotlin/Boolean, kotlin/Unit>, androidx.compose.ui/Modifier?, kotlin/Boolean, androidx.compose.ui.graphics/Color, androidx.compose.ui.graphics/Color, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassSwitch|GlassSwitch(kotlin.Boolean;kotlin.Function1<kotlin.Boolean,kotlin.Unit>;androidx.compose.ui.Modifier?;kotlin.Boolean;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/GlassToast(com.mejdi14.liquidglass/GlassToastState, androidx.compose.ui/Modifier?, com.mejdi14.liquidglass/GlassMaterial?, kotlin/String?, kotlin/String?, kotlin/String?, kotlin/String?, kotlin/Function1<com.mejdi14.liquidglass/GlassBackend, kotlin/Unit>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.mejdi14.liquidglass/GlassToast|GlassToast(com.mejdi14.liquidglass.GlassToastState;androidx.compose.ui.Modifier?;com.mejdi14.liquidglass.GlassMaterial?;kotlin.String?;kotlin.String?;kotlin.String?;kotlin.String?;kotlin.Function1<com.mejdi14.liquidglass.GlassBackend,kotlin.Unit>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassAccordionItem$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassAccordionItem$stableprop_getter|com_mejdi14_liquidglass_GlassAccordionItem$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionAttempt$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionAttempt$stableprop_getter|com_mejdi14_liquidglass_GlassActionAttempt$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionLabels$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionLabels$stableprop_getter|com_mejdi14_liquidglass_GlassActionLabels$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionState$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassActionState$stableprop_getter|com_mejdi14_liquidglass_GlassActionState$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassButtonAction$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassButtonAction$stableprop_getter|com_mejdi14_liquidglass_GlassButtonAction$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassDate$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassDate$stableprop_getter|com_mejdi14_liquidglass_GlassDate$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMaterial$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMaterial$stableprop_getter|com_mejdi14_liquidglass_GlassMaterial$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuCheck$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuCheck$stableprop_getter|com_mejdi14_liquidglass_GlassMenuCheck$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuGroup$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuGroup$stableprop_getter|com_mejdi14_liquidglass_GlassMenuGroup$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuItem$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuItem$stableprop_getter|com_mejdi14_liquidglass_GlassMenuItem$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuRadio$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassMenuRadio$stableprop_getter|com_mejdi14_liquidglass_GlassMenuRadio$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPreferences$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPreferences$stableprop_getter|com_mejdi14_liquidglass_GlassPreferences$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPress$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassPress$stableprop_getter|com_mejdi14_liquidglass_GlassPress$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassReelValue$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassReelValue$stableprop_getter|com_mejdi14_liquidglass_GlassReelValue$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchItem$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchItem$stableprop_getter|com_mejdi14_liquidglass_GlassSearchItem$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Error$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Error$stableprop_getter|com_mejdi14_liquidglass_GlassSearchResults_Error$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Loading$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Loading$stableprop_getter|com_mejdi14_liquidglass_GlassSearchResults_Loading$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Ready$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchResults_Ready$stableprop_getter|com_mejdi14_liquidglass_GlassSearchResults_Ready$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Provider$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Provider$stableprop_getter|com_mejdi14_liquidglass_GlassSearchSource_Provider$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Supplied$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchSource_Supplied$stableprop_getter|com_mejdi14_liquidglass_GlassSearchSource_Supplied$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchStrings$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSearchStrings$stableprop_getter|com_mejdi14_liquidglass_GlassSearchStrings$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSelectOption$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSelectOption$stableprop_getter|com_mejdi14_liquidglass_GlassSelectOption$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSubmenu$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSubmenu$stableprop_getter|com_mejdi14_liquidglass_GlassSubmenu$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepColors$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepColors$stableprop_getter|com_mejdi14_liquidglass_GlassSweepColors$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepRequest$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepRequest$stableprop_getter|com_mejdi14_liquidglass_GlassSweepRequest$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepState$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassSweepState$stableprop_getter|com_mejdi14_liquidglass_GlassSweepState$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTab$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTab$stableprop_getter|com_mejdi14_liquidglass_GlassTab$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTime$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassTime$stableprop_getter|com_mejdi14_liquidglass_GlassTime$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastAction$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastAction$stableprop_getter|com_mejdi14_liquidglass_GlassToastAction$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastState$stableprop_getter(): kotlin/Int // com.mejdi14.liquidglass/com_mejdi14_liquidglass_GlassToastState$stableprop_getter|com_mejdi14_liquidglass_GlassToastState$stableprop_getter(){}[0]
+final fun com.mejdi14.liquidglass/glassBackend(com.mejdi14.liquidglass/GlassPreferences = ...): com.mejdi14.liquidglass/GlassBackend // com.mejdi14.liquidglass/glassBackend|glassBackend(com.mejdi14.liquidglass.GlassPreferences){}[0]
