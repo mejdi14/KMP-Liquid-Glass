@@ -9,13 +9,9 @@ plugins {
     alias(libs.plugins.composeCompiler)
 }
 
+// The project group is part of the KLIB identity. Override only the Maven group for Central.
 group = "com.mejdi14"
-version = "0.1.0-local"
-
-publishing.repositories.maven {
-    name = "audit"
-    url = layout.buildDirectory.dir("audit-maven").get().asFile.toURI()
-}
+apply(from = rootProject.file("gradle/liquidglass-publishing.gradle.kts"))
 
 kotlin {
     explicitApi()

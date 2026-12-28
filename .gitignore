@@ -11,6 +11,11 @@ keystore.properties
 *.jks
 *.keystore
 *.p12
+*.asc
+*.gpg
+*.pgp
+*.key
+*.pem
 *.mobileprovision
 .env
 .env.*

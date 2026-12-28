@@ -8,6 +8,14 @@ plugins {
     alias(libs.plugins.composeCompiler)
 }
 
+val release = providers.gradleProperty("glassReleaseVersion").orNull.orEmpty()
+val coordinates = if (release.isEmpty()) {
+    "com.mejdi14:liquidglass:0.1.0-local"
+} else {
+    require(release.matches(Regex("""(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}"""))) { "Expected X.Y.Z" }
+    "io.github.mejdi14:liquidglass:$release"
+}
+
 kotlin {
     iosArm64()
     iosSimulatorArm64()
@@ -27,7 +35,7 @@ kotlin {
     }
     sourceSets {
         commonMain.dependencies {
-            implementation("com.mejdi14:liquidglass:0.1.0-local")
+            implementation(coordinates)
         }
         jvmTest.dependencies { implementation(libs.kotlin.test) }
     }
